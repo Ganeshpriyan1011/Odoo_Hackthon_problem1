@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global dark theme */
+:root {
+  --main-bg: #121212;
+  --main-color: #ffffff;
+  --primary-btn: #3b82f6; /* blue */
+  --add-btn: #10b981; /* green */
+  --edit-btn: #facc15; /* yellow */
+  --delete-btn: #ef4444; /* red */
+}
+
+body {
+  background-color: var(--main-bg);
+  color: var(--main-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+button.primary {
+  background-color: var(--primary-btn);
+  color: #fff;
+}
+
+button.add {
+  background-color: var(--add-btn);
+  color: #fff;
+}
+
+button.edit {
+  background-color: var(--edit-btn);
+  color: #000;
+}
+
+button.delete {
+  background-color: var(--delete-btn);
+  color: #fff;
+}

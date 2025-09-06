@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark theme */
+body {
+  @apply bg-gray-900 text-white font-sans min-h-screen;
+}
+
+/* Inputs */
+input, textarea, select {
+  @apply bg-gray-800 text-white p-3 rounded-md border-none mb-3 w-full;
+}
+
+/* Buttons */
+button {
+  @apply rounded-md px-4 py-2 font-semibold cursor-pointer transition;
+}
+
+.btn-login { @apply bg-blue-600 hover:bg-blue-700 text-white; }
+.btn-signup { @apply bg-green-600 hover:bg-green-700 text-white; }
+.btn-add { @apply bg-green-500 hover:bg-green-600 text-white; }
+.btn-edit { @apply bg-yellow-400 hover:bg-yellow-500 text-black; }
+.btn-delete { @apply bg-red-600 hover:bg-red-700 text-white; }
